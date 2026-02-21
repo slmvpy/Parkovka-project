@@ -1,9 +1,5 @@
 from django.urls import path
-
 from user.views import *
-
-
-
 
 # =-=-=-=-=-=-=-=-=-=-=-=-=-= Auth =-=-=-=-=-=-=-=-=-=-=-=-=-=
 
@@ -13,7 +9,6 @@ urlpatterns = [
     path('verify_otp' , VerifyOTPAPIView.as_view()),
     path('change_password' , ChangePasswordAPIView.as_view()),
     ]
-
 
 
 # =-=-=-=-=-=-=-=-=-=-=-=-=-= Profile =-=-=-=-=-=-=-=-=-=-=-=-=-=

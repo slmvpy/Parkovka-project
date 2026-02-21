@@ -53,7 +53,7 @@ fabric.properties
 ._zinit
 .zinit_lstupd
 zsdoc/data
-.directory_history
+.directory_history     
 /tests/_output/*
 !/tests/_output/.gitkeep
 __pycache__/

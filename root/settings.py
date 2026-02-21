@@ -171,7 +171,7 @@ EMAIL_PORT = 587                                        # SMTP server port (587 
 EMAIL_USE_TLS = True                                    # True for TLS, False for SSL
 EMAIL_HOST_USER = 'artyom.bw08@gmail.com'               # SMTP server username
 EMAIL_HOST_PASSWORD = 'ecwuhvzdscaqkjxt'                # SMTP server password
-EMAIL_USE_SSL = False                                   # Set to True if using SSL
+EMAIL_USE_SSL = False  #                                   # Set to True if using SSL
 DEFAULT_FROM_EMAIL = 'artyom.bw08@gmail.com'            # Default sender email address
 
 
